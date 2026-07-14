@@ -9,6 +9,7 @@ import java.time.Duration;
 public class datePicker {
     public static void main(String[] args) {
         WebDriver driver=new EdgeDriver();
+        //WebDriver driver=new EdgeDriver();
         driver.get("https://testautomationpractice.blogspot.com/");
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
         driver.manage().window().maximize();
